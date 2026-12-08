@@ -27,7 +27,7 @@ utilisant en débit **115200**.
 -   saisir la commande 
 
 ```Bash
-defaultconfig --f --r --p --c -L
+defaultconfig -f -r -c -L
 ```                                                                                                                                                                  
 
 ## Configuration initiale
